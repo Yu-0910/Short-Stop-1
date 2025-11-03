@@ -1,0 +1,684 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.05 0 0);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.08 0 0);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.08 0 0);
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.85 0.15 60);
+  --primary-foreground: oklch(0.05 0 0);
+  --secondary: oklch(0.15 0 0);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.15 0 0);
+  --muted-foreground: oklch(0.6 0 0);
+  --accent: oklch(0.85 0.15 60);
+  --accent-foreground: oklch(0.05 0 0);
+  --destructive: oklch(0.5 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.2 0 0);
+  --input: oklch(0.2 0 0);
+  --ring: oklch(0.6 0 0);
+  --radius: 0rem; /* Set radius to 0 for no rounded corners */
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-jp), "Noto Sans JP", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --font-bebas: var(--font-bebas-neue), "Bebas Neue", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Player detail page styles */
+@layer components {
+  /* Container and layout */
+  .player-detail-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    /* Solid background to avoid banding */
+    background: var(--background);
+    min-height: 100vh;
+  }
+
+  /* Player name header with red bar */
+  .player-name {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    border-left: 6px solid #ff4444;
+    padding-left: 15px;
+    margin-bottom: 24px;
+  }
+
+  /* Section title with red bar */
+  .section-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #fff;
+    border-left: 6px solid #ff4444;
+    padding-left: 15px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+  }
+
+  /* Profile table - restored to original size */
+  .player-info {
+    margin-bottom: 20px;
+  }
+
+  .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #333;
+  }
+
+  /* restored profile table padding and font sizes to original */
+  .info-table td {
+    padding: 12px 15px;
+    border: 1px solid #333;
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 900;
+  }
+
+  .info-table .label-cell {
+    background: #ffff44;
+    color: #000;
+    font-weight: 900;
+    width: 120px;
+    font-size: 1rem;
+  }
+
+  /* Career high stats grid - smaller cards, 2x3 layout, more square aspect ratio */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .stat-card {
+    background: #0c0c0c;
+    border: 2px solid #2e2e2e; /* thicker, more visible border */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 0;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .stat-title {
+    background: #ffff44;
+    color: #000;
+    font-weight: 900;
+    text-align: center;
+    /* make the yellow band smaller and lowered */
+    display: inline-block;
+    width: max-content;
+    padding: 4px 10px;
+    margin: 8px auto 4px;
+    font-size: 1rem;
+    line-height: 1.1;
+    letter-spacing: 0.06em;
+  }
+
+  .stat-body {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    /* Solid black, no gradient */
+    background: #000;
+    width: 100%;
+  }
+
+  /* Using Bebas Neue font with tabular-nums for consistent number display */
+  .stat-value {
+    font-family: var(--font-bebas), "Bebas Neue", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-size: 2.5rem;
+    letter-spacing: 0.5px;
+    color: #fff;
+    line-height: 1;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .stat-foot {
+    background: #1f1f1f;
+    height: 4px;
+  }
+
+  /* Career stats table - smaller size, sticky columns fixed */
+  .career-stats {
+    margin-bottom: 60px;
+  }
+
+  .stats-scroll-wrapper {
+    position: relative;
+  }
+
+  /* Removed .table-viewport wrapper to fix sticky positioning */
+  .table-scroll {
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    position: relative;
+    width: 100%;
+  }
+
+  .table-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Added fade gradient directly to .table-scroll */
+  .table-scroll::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 120px;
+    width: 18px;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, transparent 100%);
+    z-index: 2;
+  }
+
+  .stats-table {
+    min-width: 980px;
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+    /* Ensure table uses standard layout for sticky to work */
+    display: table;
+  }
+
+  /* smaller table cells */
+  .stats-table th,
+  .stats-table td {
+    border: 1px solid #333;
+    padding: 4px 6px;
+    text-align: center;
+    color: #fff;
+    white-space: nowrap;
+    font-size: 0.75rem;
+    /* Ensuring Noto Sans JP 900 for table headers and non-numeric cells */
+    font-family: var(--font-sans), "Noto Sans JP", system-ui, sans-serif;
+    font-weight: 900;
+  }
+
+  /* Added .num class for Bebas Neue font on table numbers */
+  .stats-table td.num,
+  .stats-table td .num {
+    font-family: var(--font-bebas), "Bebas Neue", sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.5px;
+  }
+
+  .stats-table th {
+    background: #ffff44;
+    color: #000;
+    font-weight: 900;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+
+  .stats-table .vertical-header {
+    /* JP labels vertically; Latin stays horizontal by omission */
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    white-space: nowrap;
+    height: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 0.8rem;
+    line-height: 1.2;
+  }
+
+  /* Enhanced sticky columns with higher z-index and explicit backgrounds */
+  .year-header,
+  .year-column {
+    position: sticky;
+    left: 0;
+    z-index: 10; /* increased z-index */
+    background: #ffff44 !important; /* force background */
+    color: #000;
+    font-weight: 900;
+    width: 70px;
+    min-width: 70px;
+    box-shadow: 3px 0 6px rgba(0, 0, 0, 0.5);
+  }
+
+  .age-header {
+    position: sticky;
+    left: 70px;
+    z-index: 9; /* increased z-index */
+    background: #ffff44 !important; /* force background */
+    color: #000;
+    font-weight: 900;
+    width: 70px;
+    min-width: 70px;
+    box-shadow: 3px 0 6px rgba(0, 0, 0, 0.4);
+  }
+
+  .age-column {
+    position: sticky;
+    left: 70px;
+    z-index: 9; /* increased z-index */
+    background: #111 !important; /* force background */
+    color: #fff;
+    width: 70px;
+    min-width: 70px;
+    box-shadow: 3px 0 6px rgba(0, 0, 0, 0.4);
+  }
+
+  .stats-table tbody tr.even-row .age-column {
+    background: #0a0a0a !important; /* slightly different for striping */
+  }
+
+  .stats-table tbody tr.even-row .year-column {
+    background: #ffff44 !important; /* keep yellow even on striped rows */
+  }
+
+  .stats-table tbody tr {
+    background: transparent;
+  }
+
+  .stats-table tbody tr.even-row {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  /* Scroll controls */
+  .scroll-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .scroll-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 200px;
+    height: 6px;
+    background: #333;
+    outline: none;
+    border-radius: 0;
+  }
+
+  .scroll-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #ffff44;
+    border: 2px solid #000;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .scroll-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #ffff44;
+    border: 2px solid #000;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .scroll-slider:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Mobile preview toggle removed - display: none */
+  .preview-toggle {
+    display: none;
+  }
+
+  .preview-btn {
+    display: none;
+  }
+
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .player-name {
+      font-size: 1.85rem;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+    }
+
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .stat-value { font-size: 2rem; }
+
+    .info-table td {
+      padding: 8px 10px;
+      font-size: 0.9rem;
+    }
+
+    .info-table .label-cell {
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .player-name {
+      font-size: 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1rem;
+    }
+
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .stat-value {
+      font-size: 1.8rem;
+      letter-spacing: 1.1px;
+    }
+
+    .info-table .label-cell {
+      width: 90px;
+      font-size: 0.8rem;
+    }
+
+    .info-table td {
+      padding: 6px 8px;
+      font-size: 0.85rem;
+    }
+  }
+
+  /* Force mobile preview mode */
+  .force-mobile .player-detail-container {
+    max-width: 390px;
+    padding: 12px;
+  }
+
+  .force-mobile .player-name {
+    font-size: 1.7rem !important;
+  }
+
+  .force-mobile .section-title {
+    font-size: 1.2rem !important;
+  }
+
+  .force-mobile .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .force-mobile .stat-value {
+    font-size: 1.8rem !important;
+    letter-spacing: 1px !important;
+  }
+}
+
+/* Player profile: shrink whole block to ~80% width including background */
+@layer components {
+  .player-profile-card {
+    width: 80% !important;
+    margin: 0 auto;
+  }
+}
+
+/* ---- Design overrides: precise fonts, cards, table sticky, and averages ---- */
+/* Fonts: numbers use Bebas Neue with tabular-nums; headers/cells use Noto 900 */
+@layer components {
+  /* Unite numeric look across cards and table */
+  .stat-value,
+  .stats-table td.num,
+  .stats-table td .num {
+    font-family: var(--font-bebas), "Bebas Neue", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.5px;
+  }
+
+  /* Explicit Noto 900 on table header/cells */
+  .stats-table th,
+  .stats-table td {
+    font-family: var(--font-sans), "Noto Sans JP", system-ui, sans-serif;
+    font-weight: 900;
+  }
+
+  /* Card: straight edges, bold border */
+  .stat-card {
+    background: #0c0c0c;
+    border: 2px solid #2e2e2e;
+    border-radius: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center the yellow band width-wise */
+    padding-top: 2px; /* move yellow band higher (less black above) */
+  }
+
+  /* Title band: yellow */
+  .stat-title {
+    background: #ffff44;
+    color: #000;
+    padding: 4px 12px;
+    line-height: 1.1;
+    letter-spacing: 0.06em;
+    text-align: center;
+    display: block;
+    width: 90%; /* occupy 90% of black area width */
+    margin: 2px auto 2px; /* move band up (less top margin) */
+  }
+
+  /* Value background: dark, centered, large */
+  .stat-value {
+    background: none;
+    color: #fff;
+    font-size: 3.4rem;
+    line-height: 1;
+    margin: 12px auto 12px;
+    padding: 6px 10px;
+    display: inline-block;
+  }
+
+  @media (max-width: 768px) { .stat-value { font-size: 2.8rem; } }
+  @media (max-width: 480px) { .stat-value { font-size: 2.2rem; letter-spacing: 1.1px; } }
+
+  /* Hide small corner badge if any */
+  .stat-number {
+    display: none !important;
+  }
+
+  /* Horizontal scroll containers */
+  .table-viewport {
+    overflow: hidden;
+    border-radius: 4px;
+  }
+  .table-scroll {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .table-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Table base */
+  .stats-table {
+    min-width: 980px;
+    border-collapse: collapse;
+    background: transparent;
+    border: 1px solid #333;
+  }
+
+  /* Header base color (yellow) */
+  .stats-table th {
+    background: #ffff44;
+    color: #000;
+    padding: 10px 8px;
+    font-size: 0.9rem;
+    border: 1px solid #333;
+    text-align: center;
+  }
+
+  /* Alternating rows */
+  .stats-table tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  /* sticky: year */
+  .stats-table th.year-header,
+  .stats-table td.year-column {
+    position: sticky;
+    left: 0;
+    z-index: 4;
+    background: #ffff44;
+    color: #000;
+    min-width: 90px;
+    width: 90px;
+  }
+
+  /* sticky: age */
+  .stats-table th.age-header {
+    position: sticky;
+    left: 70px;
+    z-index: 3;
+    background: #ffff44;
+    color: #000;
+    min-width: 70px;
+    width: 70px;
+  }
+  .stats-table td.age-column {
+    position: sticky;
+    left: 70px;
+    z-index: 3;
+    background: #1a1a1a;
+    color: #fff;
+    min-width: 70px;
+    width: 70px;
+  }
+  .stats-table tr:nth-child(even) td.age-column {
+    background: #222;
+  }
+
+  /* Vertical header (JP labels: vertical writing) */
+  .stats-table th.vertical-header {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    white-space: nowrap;
+    font-size: 0.8rem;
+    line-height: 1.2;
+  }
+
+  /* Reduce card vertical footprint and prevent forced square */
+  .stat-card { aspect-ratio: auto; }
+  .stat-card .flex-1 { padding-top: 4px; padding-bottom: 8px; }
+  .stat-title .text-sm { font-size: 1rem; }
+
+  /* Optional: stats grid responsive columns */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 1024px) {
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+

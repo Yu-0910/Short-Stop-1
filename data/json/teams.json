@@ -1,0 +1,86 @@
+[
+  {
+    "id": "YS",
+    "name": "ヤクルト",
+    "league": "cl",
+    "colorPrimary": "#005BAC",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "T",
+    "name": "阪神",
+    "league": "cl",
+    "colorPrimary": "#FFE100",
+    "colorSecondary": "#000000"
+  },
+  {
+    "id": "G",
+    "name": "巨人",
+    "league": "cl",
+    "colorPrimary": "#F97709",
+    "colorSecondary": "#000000"
+  },
+  {
+    "id": "C",
+    "name": "広島",
+    "league": "cl",
+    "colorPrimary": "#C6004A",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "DB",
+    "name": "DeNA",
+    "league": "cl",
+    "colorPrimary": "#003F8E",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "D",
+    "name": "中日",
+    "league": "cl",
+    "colorPrimary": "#002569",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "H",
+    "name": "ソフトバンク",
+    "league": "pl",
+    "colorPrimary": "#FFD700",
+    "colorSecondary": "#000000"
+  },
+  {
+    "id": "M",
+    "name": "ロッテ",
+    "league": "pl",
+    "colorPrimary": "#000000",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "F",
+    "name": "日本ハム",
+    "league": "pl",
+    "colorPrimary": "#003F8E",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "E",
+    "name": "楽天",
+    "league": "pl",
+    "colorPrimary": "#8B0000",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "L",
+    "name": "西武",
+    "league": "pl",
+    "colorPrimary": "#0047AB",
+    "colorSecondary": "#FFFFFF"
+  },
+  {
+    "id": "B",
+    "name": "オリックス",
+    "league": "pl",
+    "colorPrimary": "#002D62",
+    "colorSecondary": "#FFFFFF"
+  }
+]

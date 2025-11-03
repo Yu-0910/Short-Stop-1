@@ -1,0 +1,16 @@
+
+> npb-stats@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.1.6
+   - Local:        http://localhost:3000
+   - Network:      http://10.68.127.151:3000
+
+ ✓ Starting...
+[Error: EINVAL: invalid argument, readlink 'C:\Users\short\OneDrive\ドキュメント\デスクトップ\scrape\players\code\.next\app-build-manifest.json'] {
+  errno: -4071,
+  code: 'EINVAL',
+  syscall: 'readlink',
+  path: 'C:\\Users\\short\\OneDrive\\ドキュメント\\デスクトップ\\scrape\\players\\code\\.next\\app-build-manifest.json'
+}
+[?25h
