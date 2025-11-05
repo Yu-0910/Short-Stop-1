@@ -26,5 +26,10 @@
     "BB%": 0.0,
     "K%": 0.0,
     "qualified": false
-  }
+  },
+  {"playerId":"dummy-cl-1","year":2025,"age":27,"teamId":"T","G":143,"PA":600,"AB":540,"AVG":0.331,"OBP":0.402,"SLG":0.520,"OPS":0.922,"H":179,"HR":28,"RBI":96,"2B":36,"3B":3,"SB":15,"CS":5,"BB":60,"SO":110,"R":95,"IsoP":0.189,"IsoD":0.071,"BB%":10.0,"K%":18.3,"qualified":true},
+  {"playerId":"dummy-cl-2","year":2025,"age":29,"teamId":"C","G":140,"PA":580,"AB":520,"AVG":0.327,"OBP":0.395,"SLG":0.505,"OPS":0.900,"H":170,"HR":24,"RBI":88,"2B":34,"3B":4,"SB":12,"CS":6,"BB":58,"SO":105,"R":90,"IsoP":0.178,"IsoD":0.068,"BB%":10.0,"K%":18.1,"qualified":true},
+  {"playerId":"dummy-cl-3","year":2025,"age":25,"teamId":"G","G":138,"PA":560,"AB":500,"AVG":0.301,"OBP":0.372,"SLG":0.480,"OPS":0.852,"H":151,"HR":22,"RBI":82,"2B":28,"3B":2,"SB":10,"CS":4,"BB":55,"SO":98,"R":83,"IsoP":0.179,"IsoD":0.071,"BB%":9.8,"K%":17.5,"qualified":true},
+  {"playerId":"dummy-pl-1","year":2025,"age":26,"teamId":"B","G":143,"PA":610,"AB":550,"AVG":0.325,"OBP":0.400,"SLG":0.515,"OPS":0.915,"H":179,"HR":27,"RBI":94,"2B":35,"3B":2,"SB":18,"CS":7,"BB":62,"SO":102,"R":92,"IsoP":0.190,"IsoD":0.075,"BB%":10.2,"K%":16.7,"qualified":true},
+  {"playerId":"dummy-pl-2","year":2025,"age":28,"teamId":"L","G":141,"PA":590,"AB":530,"AVG":0.318,"OBP":0.392,"SLG":0.498,"OPS":0.890,"H":169,"HR":23,"RBI":90,"2B":33,"3B":3,"SB":14,"CS":6,"BB":59,"SO":108,"R":88,"IsoP":0.180,"IsoD":0.074,"BB%":10.0,"K%":18.3,"qualified":true}
 ]

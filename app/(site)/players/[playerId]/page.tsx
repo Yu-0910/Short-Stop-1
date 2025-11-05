@@ -5,14 +5,15 @@ import { PlayerStatsTable } from "@/components/players/player-stats-table"
 import { TeamBadge } from "@/components/players/team-badge"
 import { getPlayerById, getSeasonStats, getCareerStats } from "@/lib/data/players"
 
-export const revalidate = 3600
+export const dynamic = "force-dynamic"
+export const revalidate = 0
 
 interface PageProps {
-  params: Promise<{ playerId: string }>
+  params: { playerId: string }
 }
 
 export default async function PlayerPage({ params }: PageProps) {
-  const { playerId } = await params
+  const { playerId } = params
   const player = getPlayerById(playerId)
 
   if (!player) {

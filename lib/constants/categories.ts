@@ -12,3 +12,4 @@ export const RANKING_CATEGORIES = {
 } as const
 
 export type CategoryKey = keyof typeof RANKING_CATEGORIES
+

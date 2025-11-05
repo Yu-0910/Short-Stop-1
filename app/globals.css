@@ -109,6 +109,22 @@
 
 /* Player detail page styles */
 @layer components {
+  /* Team color vertical bars (6px) */
+  .team-T { background:#ffde00; }
+  .team-G { background:#ff6600; }
+  .team-DB { background:#0067c0; }
+  .team-C { background:#d60718; }
+  .team-D { background:#004ea2; }
+  .team-S { background:#2bbb3f; }
+  .team-Bs { background:#b79e51; }
+  .team-M { background:#222222; }
+  .team-F { background:#0077c8; }
+  .team-E { background:#7a0019; }
+  .team-L { background:#004098; }
+  .team-Hs { background:#ffdb00; }
+  /* Data ids mapping fallback */
+  .team-H { background:#ffdb00; }
+  .team-B { background:#b79e51; }
   /* Container and layout */
   .player-detail-container {
     max-width: 800px;
@@ -163,7 +179,7 @@
   }
 
   .info-table .label-cell {
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     font-weight: 900;
     width: 120px;
@@ -190,7 +206,7 @@
   }
 
   .stat-title {
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     font-weight: 900;
     text-align: center;
@@ -301,7 +317,7 @@
   }
 
   .stats-table th {
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     font-weight: 900;
     position: sticky;
@@ -327,7 +343,7 @@
     position: sticky;
     left: 0;
     z-index: 10; /* increased z-index */
-    background: #ffff44 !important; /* force background */
+    background: #f7fe1f !important; /* force background */
     color: #000;
     font-weight: 900;
     width: 70px;
@@ -339,7 +355,7 @@
     position: sticky;
     left: 70px;
     z-index: 9; /* increased z-index */
-    background: #ffff44 !important; /* force background */
+    background: #f7fe1f !important; /* force background */
     color: #000;
     font-weight: 900;
     width: 70px;
@@ -363,7 +379,7 @@
   }
 
   .stats-table tbody tr.even-row .year-column {
-    background: #ffff44 !important; /* keep yellow even on striped rows */
+    background: #f7fe1f !important; /* keep yellow even on striped rows */
   }
 
   .stats-table tbody tr {
@@ -396,7 +412,7 @@
     appearance: none;
     width: 20px;
     height: 20px;
-    background: #ffff44;
+    background: #f7fe1f;
     border: 2px solid #000;
     border-radius: 50%;
     cursor: pointer;
@@ -405,7 +421,7 @@
   .scroll-slider::-moz-range-thumb {
     width: 20px;
     height: 20px;
-    background: #ffff44;
+    background: #f7fe1f;
     border: 2px solid #000;
     border-radius: 50%;
     cursor: pointer;
@@ -515,6 +531,45 @@
   }
 }
 
+
+/* Standings table tokens and layout */
+:root {
+  --accent: #f7fe1f;
+  --bg0: #000;
+  --bg2: #1a1a1a;
+  --card-border: #555;
+  --muted: #bdbdbd;
+  --rank-col-width: 48px;
+  --team-col-width: 120px;
+}
+
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+.table { width: 100%; min-width: 1900px; border-collapse: collapse; border: 1px solid #333; table-layout: fixed; }
+
+.table thead th { background: var(--accent); color: #000; white-space: nowrap; padding: 8px; border-right: 1px solid #111; text-align: center; }
+
+.table tbody td { padding: 8px; text-align: center; white-space: nowrap; font-size: .9rem; border-top: 1px solid #333; border-right: 1px solid #333; }
+
+.table tbody tr:nth-child(even) { background: rgba(255,255,255,.05); }
+
+.table th:nth-child(1), .table td:nth-child(1){ min-width:var(--rank-col-width); width:var(--rank-col-width); padding-left:0; padding-right:0; }
+.table th:nth-child(2), .table td:nth-child(2){ min-width:var(--team-col-width); width:var(--team-col-width); }
+.table thead th.sticky-col{ position:sticky; left:0; z-index:4; backface-visibility:hidden; transform:translateZ(0); }
+.table thead th.sticky-col.second{ left:var(--rank-col-width); }
+.table tbody td.sticky-col{ position:sticky; left:0; background:var(--bg2); z-index:3; box-shadow:none; backface-visibility:hidden; transform:translateZ(0); }
+.table tbody td.sticky-col.second{ left:var(--rank-col-width); }
+
+/* Subtle divider to eliminate visual gap next to sticky columns */
+.table thead th.sticky-col.second, .table tbody td.sticky-col.second { box-shadow: 2px 0 0 #333; }
+
+/* Avoid double-divider between col1 and col2 */
+.table th:nth-child(1), .table td:nth-child(1) { border-right: none; }
+.table th:nth-child(2), .table td:nth-child(2) { border-left: 1px solid #333; }
+
+.table .team-tag{ display:none; width:6px; height:1.4em; }
+
+
 /* ---- Design overrides: precise fonts, cards, table sticky, and averages ---- */
 /* Fonts: numbers use Bebas Neue with tabular-nums; headers/cells use Noto 900 */
 @layer components {
@@ -542,36 +597,36 @@
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    align-items: center; /* center the yellow band width-wise */
-    padding-top: 2px; /* move yellow band higher (less black above) */
+    /* revert alignment to default so header band and content keep original positions */
   }
 
   /* Title band: yellow */
   .stat-title {
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     padding: 4px 12px;
     line-height: 1.1;
     letter-spacing: 0.06em;
     text-align: center;
-    display: block;
-    width: 90%; /* occupy 90% of black area width */
-    margin: 2px auto 2px; /* move band up (less top margin) */
+    /* restore original placement: inline, auto width, centered with natural margins */
+    display: inline-block;
+    width: max-content;
+    margin: 8px auto 4px;
   }
 
-  /* Value background: dark, centered, large */
+  /* Value background: dark gradient, centered, large */
   .stat-value {
-    background: none;
+    background: linear-gradient(145deg, #1a1a1a, #000);
     color: #fff;
-    font-size: 3.4rem;
+    font-size: 4.4rem;
     line-height: 1;
-    margin: 12px auto 12px;
-    padding: 6px 10px;
+    margin: 10px auto 14px;
+    padding: 6px 8px;
     display: inline-block;
   }
 
-  @media (max-width: 768px) { .stat-value { font-size: 2.8rem; } }
-  @media (max-width: 480px) { .stat-value { font-size: 2.2rem; letter-spacing: 1.1px; } }
+  @media (max-width: 768px) { .stat-value { font-size: 3.4rem; } }
+  @media (max-width: 480px) { .stat-value { font-size: 2.6rem; letter-spacing: 1.1px; } }
 
   /* Hide small corner badge if any */
   .stat-number {
@@ -586,6 +641,7 @@
   .table-scroll {
     overflow-x: auto;
     scrollbar-width: none;
+    position: relative;
   }
   .table-scroll::-webkit-scrollbar {
     display: none;
@@ -601,7 +657,7 @@
 
   /* Header base color (yellow) */
   .stats-table th {
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     padding: 10px 8px;
     font-size: 0.9rem;
@@ -620,10 +676,10 @@
     position: sticky;
     left: 0;
     z-index: 4;
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
-    min-width: 90px;
-    width: 90px;
+    min-width: 70px;
+    width: 70px;
   }
 
   /* sticky: age */
@@ -631,7 +687,7 @@
     position: sticky;
     left: 70px;
     z-index: 3;
-    background: #ffff44;
+    background: #f7fe1f;
     color: #000;
     min-width: 70px;
     width: 70px;

@@ -5,7 +5,7 @@ export function Header() {
     <header className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <Link href="/" className="text-2xl font-black tracking-tight">
+          <Link href="/" className="text-2xl font-black tracking-tight text-[#f7fe1f] hover:opacity-90">
             Short-Stop
           </Link>
           <nav className="flex gap-6">
