@@ -180,7 +180,18 @@ export default function Npb2025DemoPage() {
           el("div", { className: "row" }, [
             el("div", { className: "rank" }, [String(r.rank)]),
             el("div", { className: `teambar team-${r.team}` }),
-            el("div", { className: "name" }, [r.name]),
+            (() => {
+              const link = document.createElement("a")
+              link.className = "name-link"
+              link.href = `/player/${encodeURIComponent(r.name)}`
+              link.textContent = r.name
+              link.title = `${r.name} の選手ページへ`
+              // Touch affordance: larger tap target via padding within name cell
+              const nameCell = document.createElement("div")
+              nameCell.className = "name"
+              nameCell.appendChild(link)
+              return nameCell
+            })(),
             el("div", { className: "value" }, [String(r.value)]),
           ]),
         )
@@ -432,6 +443,8 @@ export default function Npb2025DemoPage() {
         .npb-demo .rank { width: 36px; text-align: center; background: #0a0a0a; border: 1px solid #333; padding: 4px 0; font-family: 'Bebas Neue', system-ui, sans-serif; font-size: 20px }
         .npb-demo .teambar { width: 6px; height: 24px }
         .npb-demo .name { font-weight: 900 }
+        .npb-demo .name-link { color: inherit; text-decoration: none; padding: 4px 2px; display: inline-block }
+        .npb-demo .name-link:hover, .npb-demo .name-link:focus { color: #ffff00; outline: none }
         .npb-demo .value { font-family: 'Bebas Neue', system-ui, sans-serif; font-size: 22px; letter-spacing: .5px; font-variant-numeric: tabular-nums }
         .npb-demo .grid-mini { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin-top: 14px }
         @media (max-width: 960px) { .npb-demo .grid-mini { grid-template-columns: repeat(2,1fr) } }
@@ -469,4 +482,3 @@ export default function Npb2025DemoPage() {
     </div>
   )
 }
-

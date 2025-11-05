@@ -6,7 +6,7 @@ import { TeamBadge } from "@/components/players/team-badge"
 import { getPlayerById, getSeasonStats, getCareerStats } from "@/lib/data/players"
 
 export const dynamic = "force-dynamic"
-export const revalidate = 0
+export const revalidate = 4
 
 interface PageProps {
   params: { playerId: string }
@@ -29,7 +29,7 @@ export default async function PlayerPage({ params }: PageProps) {
         <div className="flex items-start gap-3 flex-wrap">
           <h1 className="text-3xl md:text-4xl font-black border-l-4 border-red-500 pl-3">{player.name}</h1>
           {player.nameRoman && (
-            <span className="text-sm text-muted-foreground mt-2">（{player.nameRoman}）</span>
+            <span className="text-sm text-muted-foreground mt-2">{player.nameRoman}</span>
           )}
         </div>
         <div className="flex items-center gap-2">

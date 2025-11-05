@@ -107,6 +107,29 @@
   }
 }
 
+/* Force mobile preview helper */
+@layer utilities {
+  body.force-mobile {
+    display: flex;
+    justify-content: center;
+  }
+  body.force-mobile .v0-mobile-fixed {
+    width: 390px;
+    margin: 0 auto;
+  }
+
+  /* Vertical header helper (apply to <th>) */
+  .vertical-header {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    white-space: nowrap;
+    text-align: center;
+    letter-spacing: 0.02em;
+    font-size: 0.9rem;
+    line-height: 1.1;
+  }
+}
+
 /* Player detail page styles */
 @layer components {
   /* Team color vertical bars (6px) */

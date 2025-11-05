@@ -1,16 +1,1208 @@
 
 > npb-stats@0.1.0 dev
-> next dev
+> next dev -p 3000 --hostname 127.0.0.1
 
    ▲ Next.js 15.1.6
-   - Local:        http://localhost:3000
-   - Network:      http://10.68.127.151:3000
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
 
  ✓ Starting...
-[Error: EINVAL: invalid argument, readlink 'C:\Users\short\OneDrive\ドキュメント\デスクトップ\scrape\players\code\.next\app-build-manifest.json'] {
-  errno: -4071,
-  code: 'EINVAL',
-  syscall: 'readlink',
-  path: 'C:\\Users\\short\\OneDrive\\ドキュメント\\デスクトップ\\scrape\\players\\code\\.next\\app-build-manifest.json'
+ ✓ Ready in 3.5s
+ ○ Compiling / ...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 1/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 2/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+The user aborted a request.
+
+Retrying 3/3...
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
 }
-[?25h
+ ⨯ Failed to download `Noto Sans JP` from Google Fonts. Using fallback font instead.
+
+Failed to fetch `Noto Sans JP` from Google Fonts.}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+[Error [AbortError]: The user aborted a request.] {
+  type: 'aborted',
+  constructor: [Function: AbortError]
+}
+ ✓ Compiled / in 17.9s (642 modules)
+ GET / 200 in 18364ms
+ ○ Compiling /ranking/[category] ...
+ ✓ Compiled /ranking/[category] in 2s (838 modules)
+ GET / 200 in 167ms
+ GET /ranking/era 404 in 2934ms
+ GET / 200 in 40ms
+ ✓ Compiled in 382ms (403 modules)
+ GET / 200 in 102ms
+ GET /ranking/era 200 in 96ms
+ GET /ranking/era 404 in 100ms
+ GET / 200 in 27ms
+ ✓ Compiled in 447ms (403 modules)
+ ✓ Compiled in 304ms (403 modules)
+ GET / 200 in 32ms
+ GET / 200 in 16ms
+ ✓ Compiled in 241ms (403 modules)
+ GET / 200 in 21ms
+ GET / 200 in 24ms
+ GET /ranking/avg 200 in 128ms
+ GET / 200 in 15ms
+ ✓ Compiled in 971ms (824 modules)
+ GET / 200 in 649ms
+ GET / 200 in 17ms
+ ✓ Compiled in 747ms (838 modules)
+ GET / 200 in 253ms
+ ✓ Compiled in 322ms (403 modules)
+ GET / 200 in 22ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 728ms (828 modules)
+ GET /(site)/leaders 404 in 866ms
+ GET /(site)/leaders 404 in 16ms
+ GET /(site)/leaders 404 in 19ms
+ GET /(site)/leaders 404 in 13ms
+ GET /(site)/leaders 404 in 15ms
+ GET /(site)/leaders 404 in 20ms
+ GET /(site)/leaders 404 in 19ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 13ms
+ GET /(site)/leaders 404 in 17ms
+ GET /(site)/leaders 404 in 15ms
+ GET /(site)/leaders 404 in 15ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 15ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 12ms
+ GET /(site)/leaders 404 in 13ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 10ms
+ GET /(site)/leaders 404 in 12ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 13ms
+ GET /(site)/leaders 404 in 13ms
+ GET /(site)/leaders 404 in 18ms
+ GET /(site)/leaders 404 in 10ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 14ms
+ GET /(site)/leaders 404 in 15ms
+ GET /(site)/leaders 404 in 11ms
+ GET /(site)/leaders 404 in 18ms
+ GET /(site)/leaders 404 in 18ms
+ GET /(site)/leaders 404 in 10ms
+ GET /(site)/leaders 404 in 19ms
+ GET /(site)/leaders 404 in 12ms
+ GET /(site)/leaders 404 in 18ms
+ GET /(site)/leaders 404 in 12ms
+ GET /(site)/leaders 404 in 27ms
+ GET /(site)/leaders 404 in 12ms
+ GET /(site)/leaders 404 in 17ms
+ GET /(site)/leaders 404 in 13ms
+ ○ Compiling /leaders ...
+ ✓ Compiled /leaders in 3.5s (860 modules)
+ GET /leaders 200 in 3655ms
+ GET /leaders 200 in 69ms
+ ✓ Compiled in 500ms (409 modules)
+ GET /leaders 200 in 40ms
+ ✓ Compiled in 2.3s (851 modules)
+ GET /leaders 200 in 433ms
