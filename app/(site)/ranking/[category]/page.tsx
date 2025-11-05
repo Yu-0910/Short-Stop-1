@@ -35,7 +35,7 @@ export default async function RankingPage({ params, searchParams }: PageProps) {
     <div className="space-y-6">
       <div>
         <h1 className="text-3xl md:text-4xl font-black mb-2">{config.label} ランキング</h1>
-        <p className="text-muted-foreground">{year}年シーズンのトップ20選手</p>
+        <p className="text-muted-foreground">{year} 年のランキング</p>
       </div>
 
       <RankingFilters availableYears={availableYears} category={category} />
@@ -44,3 +44,4 @@ export default async function RankingPage({ params, searchParams }: PageProps) {
     </div>
   )
 }
+
